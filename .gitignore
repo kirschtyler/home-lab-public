@@ -1,0 +1,35 @@
+# Credentials and local secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+*.kdbx
+id_rsa
+id_ed25519
+secrets.yml
+secrets.yaml
+vault-password.txt
+
+# Local configuration exports and screenshots
+private/
+exports/
+screenshots/
+*.log
+
+# Terraform and local development
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+*.tfplan
+.terraformrc
+terraform.rc
+__pycache__/
+.venv/
+.DS_Store
+Thumbs.db
